@@ -1,22 +1,22 @@
 const CLUES = [
   { id: 'arch', title: 'The Arch',
     riddle: 'I always loved the Arch, the Arch was always the best. This time round the Arch is where you will go next.',
-    mission: 'Photo of you both with the Arch.' },
+    mission: 'Photo of one of you with the Arch.' },
   { id: 'tin', title: 'The Tin of Evil', img: 'img/tin.jpg',
     riddle: 'Bring me a biscuit, from this tin. The incredulous tin of evil, glu-ten.',
-    mission: 'Photo of you both with the tin, and bring back one biscuit.' },
+    mission: 'Photo of one of you with the tin, and bring back one biscuit.' },
   { id: 'wool', title: 'A Woolly Tale', img: 'img/wool.jpg',
     riddle: 'What is this picture, who would know? A Wooly Tale gave you a blow by blow.',
-    mission: 'Photo of you both with the thing in the picture.' },
+    mission: 'Photo of one of you with the thing in the picture.' },
   { id: 'vending', title: 'The Vending Jerks',
     riddle: 'As the staff we have such perks. Give me a picture of the TWO expensive vending jerks.',
-    mission: 'Two photos, one at each machine. Both of you in each.' },
+    mission: 'Two photos, one at each machine, with one of you in each.' },
   { id: 'jukebox', title: 'The Jukebox', img: 'img/floor.jpg',
     riddle: 'A jukebox is the oldest interactive that we know. Find it and consume its soul.',
-    mission: 'Photo of you both at the interactive.' },
+    mission: 'Photo of one of you at the interactive.' },
   { id: 'view', title: 'The View', img: 'img/view.jpg',
     riddle: 'Look at this view, what a wonder to see. Enjoy it with a photo and bring it to me.',
-    mission: 'Photo of you both with the view behind you.' },
+    mission: 'Photo of one of you with the view behind you.' },
 ];
 
 const KEY = 'nma-hunt-v1';
@@ -165,7 +165,7 @@ $('#galleryClose').addEventListener('click', () => $('#gallery').close());
 $('#doneClose').addEventListener('click', () => ($('#done').hidden = true));
 
 $('#resetBtn').addEventListener('click', async () => {
-  if (!confirm('Wipe this team’s progress and photos from this phone?')) return;
+  if (!confirm('Wipe this team\'s progress and photos from this phone?')) return;
   state = { team: '', found: {} };
   save();
   await clearPhotos();
