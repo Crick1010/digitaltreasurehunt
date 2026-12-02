@@ -1,5 +1,5 @@
 const CLUES = [
-  { id: 'arch', title: 'The Arch',
+  { id: 'arch', title: 'The Arch', img: 'img/arch.jpg',
     riddle: 'I always loved the Arch, the Arch was always the best. This time round the Arch is where you will go next.',
     mission: 'Photo of one of you with the Arch.' },
   { id: 'tin', title: 'The Tin of Evil', img: 'img/tin.jpg',
@@ -11,7 +11,7 @@ const CLUES = [
   { id: 'vending', title: 'The Vending Jerks',
     riddle: 'As the staff we have such perks. Give me a picture of the TWO expensive vending jerks.',
     mission: 'Two photos, one at each machine, with one of you in each.' },
-  { id: 'jukebox', title: 'The Jukebox', img: 'img/floor.jpg',
+  { id: 'jukebox', title: 'The Jukebox', img: 'img/jukebox.jpg',
     riddle: 'A jukebox is the oldest interactive that we know. Find it and consume its soul.',
     mission: 'Photo of one of you at the interactive.' },
   { id: 'view', title: 'The View', img: 'img/view.jpg',
